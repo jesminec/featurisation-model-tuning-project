@@ -7,7 +7,7 @@
 ## 📁 Project Structure
 
 ```
-featurisation-model-tuning-project/
+semiconductor-yield-prediction-feature-selection/
 │
 ├── FMT_project_Jesmine.ipynb        # Main Jupyter Notebook
 ├── FMT_project_Jesmine.html         # HTML export of the notebook
